@@ -1,0 +1,6 @@
+! Title: iiibeloved 自有白名单例外
+! Description: 放行被 Anti-AD 等过滤源误杀的正常域名；托管于 GitHub，AdGuard Home 订阅自动更新
+! Maintainer: iiibeloved
+!
+@@||crl.microsoft.com^
+@@||crl.microsoft.com.cn^
