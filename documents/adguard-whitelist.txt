@@ -1,6 +1,43 @@
 ! Title: iiibeloved 自有白名单例外
-! Description: 放行被 Anti-AD 等过滤源误杀的正常域名；托管于 GitHub，AdGuard Home 订阅自动更新
+! Description: 放行被 Anti-AD 等过滤源误杀的正常域名（系统服务 + 国内主流购物软件）；托管于 GitHub，AdGuard Home 订阅自动更新
 ! Maintainer: iiibeloved
+! Updated: 2026-12-01
 !
+! === 系统服务（修复证书校验误杀）===
 @@||crl.microsoft.com^
 @@||crl.microsoft.com.cn^
+!
+! === 国内主流购物/生活软件核心域名（防御性放行，避免过滤源误杀影响下单/登录）===
+! 淘宝 / 天猫
+@@||taobao.com^
+@@||tmall.com^
+@@||tbcdn.cn^
+! 京东
+@@||jd.com^
+@@||jdcdn.com^
+! 拼多多
+@@||pinduoduo.com^
+@@||yangkeduo.com^
+@@||pddimg.cn^
+! 得物 / 毒
+@@||dewu.com^
+@@||poizon.com^
+! 闲鱼（阿里旗下二手）
+@@||goofish.com^
+! 转转
+@@||zhuanzhuan.com^
+! 美团 / 大众点评
+@@||meituan.com^
+@@||meituan.net^
+@@||dianping.com^
+! 当当
+@@||dangdang.com^
+! 唯品会
+@@||vip.com^
+@@||vipshop.com^
+! 优衣库
+@@||uniqlo.cn^
+@@||uniqlo.com^
+! 微店
+@@||weidian.com^
+@@||xiaodian.com^
